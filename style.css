@@ -157,3 +157,229 @@ footer {
 site-header {
     display: block;
 }
+
+/* Utility Styles */
+.hidden {
+    display: none !important;
+}
+
+/* Donation Category Styles */
+.donation-categories {
+    padding: 80px 20px;
+    text-align: center;
+    background-color: white;
+}
+
+.donation-categories h2 {
+    font-size: 2.5rem;
+    margin-bottom: 60px;
+    color: var(--secondary-color);
+}
+
+.categories-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.category-card {
+    background: #f9f9f9;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.category-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+.category-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.category-card h3 {
+    font-size: 1.5rem;
+    margin: 20px;
+    color: var(--secondary-color);
+}
+
+.category-card p {
+    font-size: 1rem;
+    color: #666;
+    padding: 0 20px 20px;
+    line-height: 1.6;
+}
+
+/* User Flow Section */
+.user-flows {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 80px 20px;
+}
+
+.flow-card {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    width: 400px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.flow-card h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: var(--secondary-color);
+}
+
+/* Modal Styles */
+.modal {
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    width: 90%;
+    max-width: 700px;
+    position: relative;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.close-button {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    font-size: 2.5rem;
+    color: #999;
+    cursor: pointer;
+    transition: color 0.3s ease;
+    line-height: 1;
+}
+
+/* Registration Form */
+.item-entry {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-bottom: 15px;
+    align-items: center;
+}
+
+.item-entry select, .item-entry textarea {
+    grid-column: span 2;
+}
+
+/* Public Donation Listings */
+.latest-donations {
+    padding: 80px 20px;
+    text-align: center;
+    background-color: #fff;
+}
+
+.donation-listings {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.donation-card {
+    background: #f9f9f9;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    text-align: left;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.donation-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.donation-card-content {
+    padding: 20px;
+    flex-grow: 1;
+}
+
+/* NGO Modal Specific Styles */
+#ngo-donation-listings {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.ngo-donation-item {
+    display: grid;
+    grid-template-columns: 120px 1fr auto;
+    gap: 20px;
+    align-items: center;
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.ngo-donation-item img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.ngo-donation-details h3 {
+    margin: 0 0 10px;
+    color: var(--primary-color);
+}
+
+.ngo-donation-claim {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.ngo-donation-claim input[type="checkbox"] {
+    width: 25px;
+    height: 25px;
+}
+
+.quantity-controls {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.quantity-controls input {
+    width: 70px;
+    padding: 8px;
+    text-align: center;
+}
+
+#ngo-claim-form .cta-button {
+    width: 100%;
+    margin-top: 30px;
+}
+

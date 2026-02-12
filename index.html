@@ -13,9 +13,41 @@
             <div class="hero-text">
                 <h1>Turn Surplus Into <br> Social Impact</h1>
                 <p>A B2B2NGO marketplace to redistribute surplus corporate assets before disposal.</p>
-                <a href="#" class="cta-button">Learn More</a>
+                <a href="#donation-categories" id="learn-more-btn" class="cta-button">Learn More</a>
             </div>
         </section>
+
+        <section id="donation-categories" class="donation-categories hidden">
+            <h2>Accepted Donation Categories</h2>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?q=80&w=2070&auto=format&fit=crop" alt="Modern office furniture">
+                    <h3>Office Furniture</h3>
+                    <p>Desks, chairs, and storage solutions in good, functional condition. We welcome clean, modern designs.</p>
+                </div>
+                <div class="category-card">
+                    <img src="https://images.unsplash.com/photo-1593642702821-c8da6771f0c6?q=80&w=1932&auto=format&fit=crop" alt="Laptop computer">
+                    <h3>Electronic Products</h3>
+                    <p>Laptops, monitors, and other electronics that are functional and can be repurposed for a new life.</p>
+                </div>
+                <div class="category-card">
+                    <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?q=80&w=2070&auto=format&fit=crop" alt="Neatly folded clothing">
+                    <h3>Clothing</h3>
+                    <p>High-quality, gently used clothing for all seasons. We prioritize timeless and durable apparel.</p>
+                </div>
+                <div class="category-card">
+                    <img src="olive-oil.jpg" alt="Bottle of olive oil">
+                    <h3>Non-Perishable Food</h3>
+                    <p>Non-perishable food items like canned goods, pasta, rice, and other staples that are well within their expiry dates.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="latest-donations" class="latest-donations hidden">
+            <h2>Latest Donations</h2>
+            <div id="donation-listings" class="donation-listings"></div>
+        </section>
+
         <section class="how-it-works">
             <h2>How It Works</h2>
             <div class="steps">
@@ -36,6 +68,20 @@
                 </div>
             </div>
         </section>
+
+        <section class="user-flows">
+            <div class="flow-card corporations">
+                <h2>For Corporations</h2>
+                <p>Join our network of businesses making a difference. Reduce waste and gain valuable ESG credibility.</p>
+                <a href="#" id="register-btn" class="cta-button">Register & List Items</a>
+            </div>
+            <div class="flow-card ngos">
+                <h2>For NGOs</h2>
+                <p>Access a steady stream of high-quality donations to support your community programs.</p>
+                <a href="#" id="browse-donations-btn" class="cta-button">Browse Donations</a>
+            </div>
+        </section>
+
         <section class="about-us">
             <div class="about-us-content">
                 <h2>About WeGIVE</h2>
@@ -53,6 +99,48 @@
     <footer>
         <p>&copy; 2026 WeGIVE. All Rights Reserved.</p>
     </footer>
+
+    <div id="registration-modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h2>Register Your Corporation</h2>
+            <form id="registration-form">
+                <input type="text" name="corporationName" placeholder="Corporation Name" required>
+                <input type="text" name="address" placeholder="Address" required>
+                <input type="tel" name="telephone" placeholder="Telephone" required>
+
+                <h3>List Items for Donation</h3>
+                <div id="item-list">
+                    <div class="item-entry">
+                        <select name="itemCategory[]" required>
+                            <option value="" disabled selected>Select a Category</option>
+                            <option value="office-furniture">Office Furniture</option>
+                            <option value="electronics">Electronics</option>
+                            <option value="clothing">Clothing</option>
+                            <option value="non-perishable-food">Non-Perishable Food</option>
+                        </select>
+                        <textarea name="itemDescription[]" placeholder="Item Description" required></textarea>
+                        <input type="number" name="itemQuantity[]" placeholder="Quantity" min="1" required>
+                        <input type="file" name="itemImage[]" accept="image/*">
+                    </div>
+                </div>
+                <button type="button" id="add-item-btn">+ Add Another Item</button>
+                <button type="submit" class="cta-button">Submit</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="ngo-modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h2>Browse Available Donations</h2>
+            <form id="ngo-claim-form">
+                <div id="ngo-donation-listings" class="donation-listings"></div>
+                <button type="submit" class="cta-button">Claim Selected Items</button>
+            </form>
+        </div>
+    </div>
+
     <script src="main.js" type="module"></script>
 </body>
 </html>
